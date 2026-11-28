@@ -32,7 +32,7 @@ class Main {
         // Developer Object
         Developer d = new Developer();
 
-        d.name = "vyshnavi";
+        d.name = "kalyani";
         d.salary = 30000;
         d.programmingLanguage = "Java";
 
@@ -42,7 +42,7 @@ class Main {
         // Manager Object
         Manager m = new Manager();
 
-        m.name = "Rahul";
+        m.name = "hindu";
         m.salary = 50000;
         m.teamSize = 10;
 

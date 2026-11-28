@@ -1,7 +1,7 @@
 class Payment {
 
     void pay(double amount) {
-        System.out.println("Payment is processing");
+        System.out.println("Paying amount:"+amount);
     }
 }
 
