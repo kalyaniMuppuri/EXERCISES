@@ -6,7 +6,7 @@ class BankAccount {
 
     void deposit(double amount) {
         if (amount > 0) {
-            balance += amount;
+            balance = balance + amount;
             System.out.println("Money Deposited");
         } else {
             System.out.println("Invalid Amount");
@@ -15,7 +15,7 @@ class BankAccount {
 
     void withdraw(double amount) {
         if (amount > 0 && amount <= balance) {
-            balance -= amount;
+            balance = balance - amount;
             System.out.println("Money Withdraw");
         } else {
             System.out.println("Invalid Withdraw");
