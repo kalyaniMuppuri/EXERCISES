@@ -4,16 +4,16 @@ class Product {
     double price;
     private int quantity;
 
-    void addStock(int amount) {
-        if (amount > 0) {
-            quantity += amount;
+    void addStock(int quantity) {
+        if (quantity > 0) {
+            this.quantity += quantity;
             System.out.println("Stock Added");
         }
     }
 
-    void removeStock(int amount) {
-        if (amount > 0 && amount <= quantity) {
-            quantity -= amount;
+    void removeStock(int quantity) {
+        if (quantity > 0 && quantity <= this.quantity) {
+            this.quantity -= quantity;
             System.out.println("Stock Removed");
         } else {
             System.out.println("Invalid Stock");
